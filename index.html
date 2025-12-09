@@ -1,75 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
     <title>Document</title>
-</head>
-<body>
+  </head>
+  <body>
     <table>
-        <caption>Student Information</caption>
-        <p>This table contains the names, ages and genders of students in a class.</p>
-        <tr>
-            <th>Name</th>
-            <th>Age</th>
-            <th>Gender</th>
-            <th>Grade(out of 100)</th>
-            <th>Position</th>
-        </tr>
-        <tr>
-            <td>Mensah</td>
-            <td>29</td>
-            <td>Male</td>
-            <td>98</td>
-            <td>1st</td>
-        </tr>
-         <tr>
-            <td>Araba</td>
-            <td>26</td>
-            <td>Female</td>
-            <td>95</td>
-            <td>2nd</td>
-        </tr>
-         <tr>
-            <td>Esi</td>
-            <td>26</td>
-            <td>Female</td>
-            <td>85</td>
-            <td>3rd</td>
-        </tr>
+      <caption>
+        Student Information
+      </caption>
+      <p>
+        This table contains the names, ages and genders of students in a class.
+      </p>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Gender</th>
+        <th>Grade(out of 100)</th>
+        <th>Position</th>
+      </tr>
+      <tr>
+        <td>Mensah</td>
+        <td>29</td>
+        <td>Male</td>
+        <td>98</td>
+        <td>1st</td>
+      </tr>
+      <tr>
+        <td>Araba</td>
+        <td>26</td>
+        <td>Female</td>
+        <td>95</td>
+        <td>2nd</td>
+      </tr>
+      <tr>
+        <td>Esi</td>
+        <td>26</td>
+        <td>Female</td>
+        <td>85</td>
+        <td>3rd</td>
+      </tr>
     </table>
-    <br>
-    <br>
-    <form >
-        <label >First Name</label>
-        <br>
-        <input type="text" name="name">
-        <br>
-        <label name="name">Last Name</label>
-        <br>
-        <input type="text" name="name">
-        <br>
-        <label >Email</label>
-        <br>
-        <input type="email" name="Email">
-        <br>
-        <label >Phone Number</label>
-        <br>
-        <input type="tel" name="Number">
-        <br>
-        <label >Age</label>
-        <br>
-        <input type="number" name="Age">
-        <br>
-        <label >Choose your Gender</label>
-        <br>
-        <input type="radio">Male
-        <input type="radio">Female
-        <input type="radio">Other
-        <br>
-        <button onclick="submit">submit</button>
+    <br />
+    <br />
+    <form>
+      <label>First Name</label>
+      <br />
+      <input type="text" name="name" />
+      <br />
+      <label name="name">Last Name</label>
+      <br />
+      <input type="text" name="name" />
+      <br />
+      <label>Email</label>
+      <br />
+      <input type="email" name="Email" />
+      <br />
+      <label>Phone Number</label>
+      <br />
+      <input type="tel" name="Number" />
+      <br />
+      <label>Age</label>
+      <br />
+      <input type="number" name="Age" />
+      <br />
+      <label>Choose your Gender</label>
+      <br />
+      <div class="genderSelector">
+        Male<input type="radio" />
+        <br />
+        Female<input type="radio" />
+        <br />
+        Other<input type="radio" />
+      </div>
 
-
+      <br />
+      <button onclick="submit">submit</button>
     </form>
-</body>
+  </body>
 </html>
